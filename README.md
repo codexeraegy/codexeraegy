@@ -1,16 +1,29 @@
-## Hi there 👋
+<p align="center">
+  <img src="https://github.com/codexeraegy.png?size=240" width="112" height="112" alt="Codexera" />
+</p>
 
-<!--
-**codexeraegy/codexeraegy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Codexera</h1>
 
-Here are some ideas to get you started:
+<p align="center"><b>A software studio. We design, build and ship web and mobile products.</b></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### What we do
+
+- Web applications and product sites
+- Mobile apps
+- Backend services, APIs and databases
+- Interface design and front-end implementation
+
+### Stack
+
+TypeScript · Next.js / React · Tailwind CSS · Node.js · PostgreSQL · Python · Vercel
+
+### Repositories
+
+Repositories are prefixed by type: `site-` for marketing sites, `app-` for products, `api-` for backends, `tool-` for internal tooling, `lab-` for experiments.
+
+### Contact
+
+- Email: [codexera.egy@gmail.com](mailto:codexera.egy@gmail.com)
+- Egypt
